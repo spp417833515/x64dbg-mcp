@@ -1,0 +1,9 @@
+# 运行依赖
+mcp>=1.27
+frida>=17
+frida-tools>=14
+mss>=9
+pillow>=10
+uvicorn>=0.30
+# 开发
+pytest>=8

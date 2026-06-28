@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "remote-behavior-agent": {
+      "command": "D:\\Apps\\Python312\\python.exe",
+      "args": ["-m", "agent.main", "--transport", "stdio"],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONPATH": "D:\\admin\\Desktop\\x64dbg-mcp"
+      }
+    }
+  }
+}
